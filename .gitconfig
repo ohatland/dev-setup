@@ -1,0 +1,25 @@
+[user]
+    name = Øyvind Hatland
+    email = oyvind@hatland.dev
+
+[alias]
+    l = log --oneline --graph --decorate
+    s = status
+    c = checkout
+    cb = checkout -b
+    a = add
+    aa = add --all
+    co = commit
+    pu = push
+
+[color]
+    ui = auto
+
+[init]
+    defaultBranch = main
+
+[push]
+    autoSetupRemote = true
+
+[credential]
+    helper = store
