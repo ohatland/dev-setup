@@ -9,7 +9,7 @@
     cb = checkout -b
     a = add
     aa = add --all
-    co = commit
+    cm = commit -m
     pu = push
 
 [color]
